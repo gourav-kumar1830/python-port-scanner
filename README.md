@@ -1,17 +1,38 @@
-# Python Port Scanner
+# 🔎 Python Port Scanner
 
-This project is a simple Python-based port scanner that checks open ports on a target machine.
+A beginner-friendly **TCP port scanner built with Python** to understand network reconnaissance, TCP connections, sockets, and the concept of identifying exposed services on a target host.
 
-## Features
-- Scans ports from 1 to 1024
-- Detects open ports
-- Built using Python socket programming
+> ⚠️ **Ethical Use:** Use this tool only against systems you own or have explicit permission to test. Unauthorized scanning can be illegal or against organizational policies.
 
-## How to Run
+## 🎯 What I Learned
 
-1. Install Python
-2. Run the script
+This project helped me practice:
 
-python port_scanner.py
+- Python socket programming
+- TCP connection concepts
+- IP addresses and network ports
+- Basic network reconnaissance
+- Exception/timeout handling
+- Writing a simple cybersecurity automation tool
 
-3. Enter the target IP address
+## ✨ Features
+
+- Scans TCP ports **1–1024**
+- Accepts a target IP address from the user
+- Detects reachable/open TCP ports
+- Uses Python's built-in `socket` module
+- Uses a short connection timeout to keep the scan practical
+- Displays open ports and a completion message
+
+## 🛠️ Technologies
+
+- **Python 3**
+- **socket** — built-in Python networking library
+- TCP/IP fundamentals
+
+## 📁 Project Structure
+
+```text
+python-port-scanner/
+├── port_scanner.py
+└── README.md
