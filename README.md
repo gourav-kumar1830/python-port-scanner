@@ -38,10 +38,15 @@ python-port-scanner/
 ├── README.md
 └── screenshots/
     └── scanner-output.png
-🚀 Getting Started
-1. Clone the Repository
+```
+
+## 🚀 Getting Started
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/gourav-kumar1830/python-port-scanner.git
 cd python-port-scanner
+
 2. Run the Scanner
 
 On Linux/Kali:
@@ -69,7 +74,11 @@ Port 80 is OPEN
 Port 445 is OPEN
 
 Scan completed.
-📸 Example Output
+
+```
+## 📸 Example Output
+
+![Port Scanner Output](screenshots/scanner-output.png)
 
 🔬 How It Works
 
