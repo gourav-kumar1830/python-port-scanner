@@ -41,30 +41,41 @@ python-port-scanner/
 ```
 
 ## 🚀 Getting Started
+
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/gourav-kumar1830/python-port-scanner.git
 cd python-port-scanner
+```
 
-2. Run the Scanner
+### 2. Run the Scanner
 
-On Linux/Kali:
+**On Linux/Kali:**
 
+```bash
 python3 port_scanner.py
+```
 
-On Windows:
+**On Windows:**
 
+```bash
 python port_scanner.py
-3. Enter a Target IP
+```
+
+### 3. Enter a Target IP
 
 The program will ask:
 
+```text
 Enter target IP:
+```
 
 Enter the IP address of a system you own or are authorized to test.
 
-Example
+### Example
+
+```text
 Enter target IP: 192.168.56.20
 
 Scanning 192.168.56.20...
@@ -74,48 +85,50 @@ Port 80 is OPEN
 Port 445 is OPEN
 
 Scan completed.
-
 ```
+
 ## 📸 Example Output
 
 ![Port Scanner Output](screenshots/scanner-output.png)
 
-🔬 How It Works
+## 🔬 How It Works
 
 The program:
 
-Takes a target IP address from the user.
-Loops through TCP ports 1–1024.
-Creates a TCP socket for each port.
-Attempts to establish a TCP connection using connect_ex().
-Reports the port when the connection succeeds.
-Closes the socket and continues scanning.
-📚 What I Plan to Improve
+1. Takes a target IP address from the user.
+2. Loops through TCP ports 1–1024.
+3. Creates a TCP socket for each port.
+4. Attempts to establish a TCP connection using `connect_ex()`.
+5. Reports the port when the connection succeeds.
+6. Closes the socket and continues scanning.
+
+## 📚 What I Plan to Improve
 
 This is an early cybersecurity learning project.
 
 Future improvements may include:
 
-Custom port ranges
-Command-line arguments
-Better error handling
-Service/version detection
-Controlled concurrent scanning
-Saving scan results to a file
-More informative output
-📌 Learning Context
+- Custom port ranges
+- Command-line arguments
+- Better error handling
+- Service/version detection
+- Controlled concurrent scanning
+- Saving scan results to a file
+- More informative output
 
-Built as part of my journey toward an entry-level SOC / Cybersecurity Analyst role and to strengthen my understanding of networking and Python for security automation.
+## 📌 Learning Context
 
-⚠️ Responsible Use
+Built as part of my journey toward an **entry-level SOC / Cybersecurity Analyst** role and to strengthen my understanding of networking and Python for security automation.
 
-This tool is intended for educational purposes and authorized security testing only.
+## ⚠️ Responsible Use
+
+This tool is intended for **educational purposes and authorized security testing only**.
 
 Do not scan systems or networks without permission.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Gourav Kumar
+**Gourav Kumar**
 
-GitHub: @gourav-kumar1830
-LinkedIn: Gaurav Kumar
+- GitHub: [@gourav-kumar1830](https://github.com/gourav-kumar1830)
+- LinkedIn: [Gaurav Kumar](https://www.linkedin.com/in/gaurav-bca/)
